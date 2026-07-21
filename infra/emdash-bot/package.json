@@ -17,7 +17,7 @@
 		"test:watch": "vitest --config vitest.config.ts"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "1.36.3",
+		"@cloudflare/vite-plugin": "1.45.1",
 		"@cloudflare/vitest-pool-workers": "catalog:",
 		"@flue/vite": "0.4.0-nightly.202605171039",
 		"typescript": "catalog:",
@@ -28,8 +28,8 @@
 	"dependencies": {
 		"@cloudflare/sandbox": "^0.12.1",
 		"@flue/runtime": "0.4.0-nightly.202605171039",
-		"agents": "^0.14.5",
-		"hono": "4.12.27",
-		"valibot": "^1.4.1"
+		"agents": "^0.17.4",
+		"hono": "4.12.30",
+		"valibot": "^1.4.2"
 	}
 }
