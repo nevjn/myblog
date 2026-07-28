@@ -46,7 +46,7 @@
 		"knip": "^5.84.1",
 		"oxfmt": "^0.59.0",
 		"oxlint": "^1.74.0",
-		"oxlint-tsgolint": "^0.25.0",
+		"oxlint-tsgolint": "^7.0.2001",
 		"pkg-pr-new": "^0.0.78",
 		"prettier": "^3.9.5",
 		"prettier-plugin-astro": "^0.14.1",
