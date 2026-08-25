@@ -92,7 +92,7 @@
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "^4.6.0",
     "@vitest/browser-playwright": "^4.1.10",
-    "jsdom": "^26.1.0",
+    "jsdom": "^30.0.1",
     "playwright": "^1.61.1",
     "publint": "catalog:",
     "tailwindcss": "^4.1.10",
